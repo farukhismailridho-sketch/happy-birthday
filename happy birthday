@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday! 🎉</title>
+    <!-- Hubungkan ke Animate.css untuk animasi instan -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Musik Latar (Ganti url dengan lagu romantis/ceria) -->
+    <audio id="bg-music" src="birthdaysong.mp3" loop></audio>
+
+    <div class="container">
+        <div class="card animate__animated animate__zoomIn">
+            <h1 class="animate__animated animate__pulse animate__infinite">Happy Birthday, Kamu! 🎂</h1>
+            <p class="text-ucapan">Semoga hari-harimu penuh kebahagiaan, selalu sehat, dan semua impianmu tercapai.</p>
+            <button id="btn-kejutan" onclick="mulaiKejutan()">Klik Kejutan ✨</button>
+        </div>
+    </div>
+
+    <!-- Panggil Script Confetti -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
